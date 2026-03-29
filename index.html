@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clinic Hub | Premium Healthcare Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar">
+        <div class="logo">
+          <div class="logo-icon">C</div>
+          <span>ClinicHub</span>
+        </div>
+        <nav>
+          <a href="#" class="active" id="nav-dashboard">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            Dashboard
+          </a>
+          <a href="#" id="nav-patients">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            Patients
+          </a>
+          <a href="#" id="nav-appointments">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Appointments
+          </a>
+          <a href="#" id="nav-reports">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            Reports
+          </a>
+        </nav>
+        <div class="user-profile">
+          <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" alt="UserAvatar" id="user-avatar" />
+          <div class="user-info">
+            <span class="user-name">Dr. Sarah Miller</span>
+            <span class="user-role">Administrator</span>
+          </div>
+        </div>
+      </aside>
+      <main class="content">
+        <header>
+          <h1>Overview</h1>
+          <div class="header-actions">
+            <button class="btn btn-secondary" id="btn-search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </button>
+            <button class="btn btn-primary" id="btn-new-appointment">+ New Appointment</button>
+          </div>
+        </header>
+
+        <section class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon icon-blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="stat-info">
+              <span class="stat-label">Total Patients</span>
+              <span class="stat-value">1,280</span>
+              <span class="stat-change positive">+12% this month</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon icon-green">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <div class="stat-info">
+              <span class="stat-label">Appointments</span>
+              <span class="stat-value">42</span>
+              <span class="stat-change">Today</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon icon-purple">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/><line x1="16" y1="8" x2="2" y2="22"/><line x1="17.5" y1="15" x2="9" y2="15"/></svg>
+            </div>
+            <div class="stat-info">
+              <span class="stat-label">Surgeries</span>
+              <span class="stat-value">8</span>
+              <span class="stat-change">Scheduled</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="main-grid">
+          <div class="card recent-appointments">
+            <div class="card-header">
+              <h2>Upcoming Appointments</h2>
+              <a href="#" class="view-all">View All</a>
+            </div>
+            <div class="appointment-list">
+              <div class="appointment-item">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Alice" alt="Patient1" />
+                <div class="patient-details">
+                  <span class="patient-name">Alice Johnson</span>
+                  <span class="appointment-type">General Consultation</span>
+                </div>
+                <span class="appointment-time">09:00 AM</span>
+                <span class="status-badge status-on-time">On Time</span>
+              </div>
+              <div class="appointment-item">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Bob" alt="Patient2" />
+                <div class="patient-details">
+                  <span class="patient-name">Robert Smith</span>
+                  <span class="appointment-type">Dental Checkup</span>
+                </div>
+                <span class="appointment-time">10:30 AM</span>
+                <span class="status-badge status-waiting">Waiting</span>
+              </div>
+              <div class="appointment-item">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Charlie" alt="Patient3" />
+                <div class="patient-details">
+                  <span class="patient-name">Charlie Davis</span>
+                  <span class="appointment-type">Therapy Session</span>
+                </div>
+                <span class="appointment-time">01:00 PM</span>
+                <span class="status-badge status-upcoming">Upcoming</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card recent-activity">
+            <div class="card-header">
+              <h2>Medical Activity</h2>
+            </div>
+            <div class="activity-chart-placeholder">
+              <div class="bar-chart">
+                <div class="bar" style="height: 60%"></div>
+                <div class="bar" style="height: 80%"></div>
+                <div class="bar" style="height: 40%"></div>
+                <div class="bar" style="height: 90%"></div>
+                <div class="bar" style="height: 70%"></div>
+                <div class="bar" style="height: 85%"></div>
+                <div class="bar" style="height: 50%"></div>
+              </div>
+              <div class="chart-labels">
+                <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
